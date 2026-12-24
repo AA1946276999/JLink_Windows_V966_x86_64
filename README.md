@@ -10,3 +10,4 @@ https://www.ilanzou.com/s/876l2LtS
 
 下载地址
 https://www.segger.com/downloads/flasher
+Flasher_Windows_V1016_x86_64的下载地址：https://www.ilanzou.com/s/6ZW0zFrWO
